@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "samirlabs", "samirlabs\samirlabs.csproj", "{A2E59B32-A879-4A66-AD60-8C8D5E283D78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "samirlabs2", "samirlabs2\samirlabs2.csproj", "{DF85C3C7-330A-43FF-B5B6-F3A753ED66E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "samirdbconnection", "samirdbconnection\samirdbconnection.csproj", "{3BCBBC5E-CB5F-4383-AA26-E328506C33EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "samirdbconnection", "samirdbconnection\samirdbconnection.csproj", "{FE3718EC-2154-41FE-8E19-DEF85D0D7013}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2E59B32-A879-4A66-AD60-8C8D5E283D78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2E59B32-A879-4A66-AD60-8C8D5E283D78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2E59B32-A879-4A66-AD60-8C8D5E283D78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2E59B32-A879-4A66-AD60-8C8D5E283D78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF85C3C7-330A-43FF-B5B6-F3A753ED66E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF85C3C7-330A-43FF-B5B6-F3A753ED66E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF85C3C7-330A-43FF-B5B6-F3A753ED66E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF85C3C7-330A-43FF-B5B6-F3A753ED66E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BCBBC5E-CB5F-4383-AA26-E328506C33EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BCBBC5E-CB5F-4383-AA26-E328506C33EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BCBBC5E-CB5F-4383-AA26-E328506C33EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BCBBC5E-CB5F-4383-AA26-E328506C33EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE3718EC-2154-41FE-8E19-DEF85D0D7013}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE3718EC-2154-41FE-8E19-DEF85D0D7013}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE3718EC-2154-41FE-8E19-DEF85D0D7013}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE3718EC-2154-41FE-8E19-DEF85D0D7013}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

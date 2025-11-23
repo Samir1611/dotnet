@@ -1,0 +1,14 @@
+D:\dotnet\Preexam\Preexam\bin\Debug\net9.0\Preexam.exe
+D:\dotnet\Preexam\Preexam\bin\Debug\net9.0\Preexam.deps.json
+D:\dotnet\Preexam\Preexam\bin\Debug\net9.0\Preexam.runtimeconfig.json
+D:\dotnet\Preexam\Preexam\bin\Debug\net9.0\Preexam.dll
+D:\dotnet\Preexam\Preexam\bin\Debug\net9.0\Preexam.pdb
+D:\dotnet\Preexam\Preexam\obj\Debug\net9.0\Preexam.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet\Preexam\Preexam\obj\Debug\net9.0\Preexam.AssemblyInfoInputs.cache
+D:\dotnet\Preexam\Preexam\obj\Debug\net9.0\Preexam.AssemblyInfo.cs
+D:\dotnet\Preexam\Preexam\obj\Debug\net9.0\Preexam.csproj.CoreCompileInputs.cache
+D:\dotnet\Preexam\Preexam\obj\Debug\net9.0\Preexam.dll
+D:\dotnet\Preexam\Preexam\obj\Debug\net9.0\refint\Preexam.dll
+D:\dotnet\Preexam\Preexam\obj\Debug\net9.0\Preexam.pdb
+D:\dotnet\Preexam\Preexam\obj\Debug\net9.0\Preexam.genruntimeconfig.cache
+D:\dotnet\Preexam\Preexam\obj\Debug\net9.0\ref\Preexam.dll

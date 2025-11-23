@@ -1,0 +1,39 @@
+﻿@model List<SammyShoppingCart.Models.CartItem>
+    @{
+    ViewData["Title"] = "Shopping Cart";
+    var products = ViewBag.Products as List<SammyShoppingCart.Models.Product>;
+}
+
+<h2>Available Products</h2>
+    <table class="table">
+    <tr><th>Name</th><th>Price</th><th></th></tr>
+    @foreach (var p in products)
+{
+    <tr>
+        <td>@p.Name</td>
+        <td>$@p.Price</td>
+        <td><a class="btn btn-success" href="/Cart/Add/@p.Id">Add to Cart</a></td>
+        </tr>
+}
+</table>
+
+    <h2>Your Cart</h2>
+    @if (!Model.Any())
+{
+    <p>Your cart is empty.</p>
+}
+else
+{
+    <table class="table">
+        <tr><th>Name</th><th>Quantity</th><th>Price</th><th></th></tr>
+        @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Product.Name</td>
+            <td>@item.Quantity</td>
+            <td>$@(item.Product.Price * item.Quantity)</td>
+            <td><a class="btn btn-danger" href="/Cart/Remove/@item.Product.Id">Remove</a></td>
+            </tr>
+    }
+    </table>
+}

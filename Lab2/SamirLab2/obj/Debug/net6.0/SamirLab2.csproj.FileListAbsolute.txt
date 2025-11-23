@@ -1,0 +1,15 @@
+D:\dotnet\Lab2\SamirLab2\bin\Debug\net6.0\SamirLab2.exe
+D:\dotnet\Lab2\SamirLab2\bin\Debug\net6.0\SamirLab2.deps.json
+D:\dotnet\Lab2\SamirLab2\bin\Debug\net6.0\SamirLab2.runtimeconfig.json
+D:\dotnet\Lab2\SamirLab2\bin\Debug\net6.0\SamirLab2.dll
+D:\dotnet\Lab2\SamirLab2\bin\Debug\net6.0\SamirLab2.pdb
+D:\dotnet\Lab2\SamirLab2\obj\Debug\net6.0\SamirLab2.csproj.AssemblyReference.cache
+D:\dotnet\Lab2\SamirLab2\obj\Debug\net6.0\SamirLab2.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet\Lab2\SamirLab2\obj\Debug\net6.0\SamirLab2.AssemblyInfoInputs.cache
+D:\dotnet\Lab2\SamirLab2\obj\Debug\net6.0\SamirLab2.AssemblyInfo.cs
+D:\dotnet\Lab2\SamirLab2\obj\Debug\net6.0\SamirLab2.csproj.CoreCompileInputs.cache
+D:\dotnet\Lab2\SamirLab2\obj\Debug\net6.0\SamirLab2.dll
+D:\dotnet\Lab2\SamirLab2\obj\Debug\net6.0\refint\SamirLab2.dll
+D:\dotnet\Lab2\SamirLab2\obj\Debug\net6.0\SamirLab2.pdb
+D:\dotnet\Lab2\SamirLab2\obj\Debug\net6.0\SamirLab2.genruntimeconfig.cache
+D:\dotnet\Lab2\SamirLab2\obj\Debug\net6.0\ref\SamirLab2.dll

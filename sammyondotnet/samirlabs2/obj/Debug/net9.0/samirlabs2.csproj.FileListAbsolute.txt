@@ -1,0 +1,14 @@
+D:\dotnet\sammyondotnet\samirlabs2\bin\Debug\net9.0\samirlabs2.exe
+D:\dotnet\sammyondotnet\samirlabs2\bin\Debug\net9.0\samirlabs2.deps.json
+D:\dotnet\sammyondotnet\samirlabs2\bin\Debug\net9.0\samirlabs2.runtimeconfig.json
+D:\dotnet\sammyondotnet\samirlabs2\bin\Debug\net9.0\samirlabs2.dll
+D:\dotnet\sammyondotnet\samirlabs2\bin\Debug\net9.0\samirlabs2.pdb
+D:\dotnet\sammyondotnet\samirlabs2\obj\Debug\net9.0\samirlabs2.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet\sammyondotnet\samirlabs2\obj\Debug\net9.0\samirlabs2.AssemblyInfoInputs.cache
+D:\dotnet\sammyondotnet\samirlabs2\obj\Debug\net9.0\samirlabs2.AssemblyInfo.cs
+D:\dotnet\sammyondotnet\samirlabs2\obj\Debug\net9.0\samirlabs2.csproj.CoreCompileInputs.cache
+D:\dotnet\sammyondotnet\samirlabs2\obj\Debug\net9.0\samirlabs2.dll
+D:\dotnet\sammyondotnet\samirlabs2\obj\Debug\net9.0\refint\samirlabs2.dll
+D:\dotnet\sammyondotnet\samirlabs2\obj\Debug\net9.0\samirlabs2.pdb
+D:\dotnet\sammyondotnet\samirlabs2\obj\Debug\net9.0\samirlabs2.genruntimeconfig.cache
+D:\dotnet\sammyondotnet\samirlabs2\obj\Debug\net9.0\ref\samirlabs2.dll
